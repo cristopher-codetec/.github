@@ -28,6 +28,12 @@ Repositórios principais do backend e serviços fundamentais.
 - [b2b-portal-v2](https://github.com/zydontecnologia/b2b-portal-v2)
 - [zydon-portal](https://github.com/zydontecnologia/zydon-portal)
 - [zydon-portal-mcp](https://github.com/zydontecnologia/zydon-portal-mcp)
+- [zydon-audit](https://github.com/zydontecnologia/zydon-audit)
+- [zydon-blackops](https://github.com/zydontecnologia/zydon-blackops)
+- [zydon-ai-standards](https://github.com/zydontecnologia/zydon-ai-standards)
+- [zydon-prompts](https://github.com/zydontecnologia/zydon-prompts)
+- [cloe-guardian](https://github.com/zydontecnologia/cloe-guardian)
+- [zydon-accredit-skw](https://github.com/zydontecnologia/zydon-accredit-skw)
 
 ## Core Frontend
 
@@ -46,6 +52,7 @@ Interfaces de usuário e bibliotecas de componentes.
 - [zoe-ai-react](https://github.com/zydontecnologia/zoe-ai-react)
 - [b2b-react](https://github.com/zydontecnologia/b2b-react)
 - [b2b-portal-front-v2](https://github.com/zydontecnologia/b2b-portal-front-v2)
+- [vision-react](https://github.com/zydontecnologia/vision-react)
 
 ## Backend Plugins
 
@@ -57,6 +64,9 @@ Plugins e integrações do lado do servidor.
 - [zydon-plugin-bling-api](https://github.com/zydontecnologia/zydon-plugin-bling-api)
 - [zydon-plugin-tiny-api](https://github.com/zydontecnologia/zydon-plugin-tiny-api)
 - [zydon-plugin-frenet-api](https://github.com/zydontecnologia/zydon-plugin-frenet-api)
+- [zydon-plugin-sankhya-api](https://github.com/zydontecnologia/zydon-plugin-sankhya-api)
+- [zydon-plugin-omie-api](https://github.com/zydontecnologia/zydon-plugin-omie-api)
+- [zydon-plugin-portal-renderer-api](https://github.com/zydontecnologia/zydon-plugin-portal-renderer-api)
 
 ## Frontend Plugins + Config
 
@@ -67,6 +77,9 @@ Plugins de frontend e configurações de ambiente.
 - [zydon-plugin-bling](https://github.com/zydontecnologia/zydon-plugin-bling)
 - [zydon-plugin-tiny](https://github.com/zydontecnologia/zydon-plugin-tiny)
 - [zydon-plugin-frenet](https://github.com/zydontecnologia/zydon-plugin-frenet)
+- [zydon-plugin-sankhya](https://github.com/zydontecnologia/zydon-plugin-sankhya)
+- [zydon-plugin-omie](https://github.com/zydontecnologia/zydon-plugin-omie)
+- [zydon-plugin-portal-renderer](https://github.com/zydontecnologia/zydon-plugin-portal-renderer)
 
 ## Devops
 
@@ -74,6 +87,7 @@ Infraestrutura e operações.
 
 - [zydon-devops](https://github.com/zydontecnologia/zydon-devops)
 - [zydon-agents](https://github.com/zydontecnologia/zydon-agents)
+- [zydon-development-okf](https://github.com/zydontecnologia/zydon-development-okf)
 
 ## Issues
 
